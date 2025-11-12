@@ -1,0 +1,195 @@
+/* ==== GENERAL RESET ==== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+}
+
+/* ==== BODY ==== */
+body {
+  width: 370px;
+  min-height: 540px;
+  background: white;
+  color: #faf0e6;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 20px;
+  border:none
+}
+
+/* ==== CONTAINER ==== */
+.container {
+  width: 100%;
+  background: #faf0e6;
+  border-radius: 16px;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* ==== HEADER ==== */
+h2 {
+  font-size: 22px;
+  color: black;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.subtitle {
+  font-size: 13px;
+  color: #353333;
+  margin-bottom: 20px;
+}
+
+/* ==== TEXTAREA ==== */
+textarea {
+  width: 100%;
+  height: 150px;
+  resize: none;
+  border: 1px solid #333;
+  border-radius: 10px;
+  padding: 10px;
+  font-size: 14px;
+  background-color:#faf0e6;
+  color: black;
+  outline: none;
+  transition: border 0.3s ease;
+}
+
+textarea:focus {
+  border: 1px solid #00e5ff;
+  box-shadow: 0 0 6px rgba(0, 229, 255, 0.6);
+}
+
+/* ==== BUTTON CONTAINER ==== */
+.btn-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  width: 100%;
+  margin: 15px 0;
+}
+
+/* ==== BUTTONS ==== */
+button {
+  flex: 1;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: #c1916b;
+  border-color: black;
+  color: #0d0d1a;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: #c1916b;
+  transform: translateY(-2px);
+  box-shadow: 0 2px 10px rgba(0, 229, 255, 0.4);
+}
+
+#saveBtn {
+  background:#c1916b ;
+  color: black;
+}
+
+#saveBtn:hover {
+  background: #c1916b;
+}
+/* ==== OUTPUT BOX ==== */
+.output-box {
+  width: 100%;
+  max-height: 350px; /* 👈 fixed height for scrolling */
+  background: #eed9c4;
+  border: 1px solid #333;
+  border-radius:10px;
+  padding: 12px;
+  font-family: 'Consolas', monospace;
+  line-height: 1.5;
+  overflow-y: auto; /* enables scroll */
+  transition: 0.3s ease;
+  color: blue; /* 👈 orange text for AI output */
+  word-wrap: break-word;
+}
+.output-box:focus {
+  border: 1px solid #00e5ff;
+  box-shadow: 0 0 6px rgba(0, 229, 255, 0.6);
+}
+
+/* Optional: placeholder styling for when box is empty */
+.placeholder {
+  color: #888;
+  font-size: 13px;
+}
+
+/* ==== CUSTOM SCROLLBAR ==== */
+.output-box::-webkit-scrollbar {
+  width: 8px;
+}
+
+.output-box::-webkit-scrollbar-track {
+  background: #f5e7d2; /* light beige background */
+  border-radius: 10px;
+}
+
+.output-box::-webkit-scrollbar-thumb {
+  background: grey; /* orange scroll thumb */
+  border-radius: 10px;
+}
+
+.output-box::-webkit-scrollbar-thumb:hover {
+  background: rgb(104, 104, 104) /* darker orange on hover */
+}
+/* ==== CODE STYLING INSIDE OUTPUT ==== */
+.output-box code,
+.output-box pre {
+  color: #0077ff; /* bright blue for code text */
+  background: rgba(0, 0, 0, 0.08); /* subtle background to highlight code */
+  font-family: 'Courier New', monospace;
+  border-radius: 6px;
+  padding: 2px 5px;
+  display: inline-block;
+  white-space: pre-wrap; /* wrap long code lines */
+}
+
+.output-box pre {
+  display: block;
+  padding: 10px;
+  margin-top: 8px;
+  overflow-x: auto;
+}
+
+
+/* ==== FOOTER ==== */
+.footer {
+  margin-top: 15px;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  color: #aaa;
+}
+
+
+
+
+#settingsBtn {
+  background: transparent;
+  border: none;
+  color: #aaa;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+#settingsBtn:hover {
+  color: #00e5ff;
+  transform: rotate(30deg);
+}

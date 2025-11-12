@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DevDocs+</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <h2>🧠 DevDocs+</h2>
+    <p class="subtitle">AI-powered Developer Doc Assistant</p>
+
+    <!-- Input Area -->
+    <textarea id="inputText" placeholder="Paste or select code/text..."></textarea>
+
+    <!-- Buttons -->
+    <div class="btn-container">
+      <button id="explainBtn">🧩 Explain</button>
+      <button id="summarizeBtn">📝 Summarize</button>
+      <button id="searchBtn">💾 Search</button>
+    
+
+    </div>
+
+    <!-- Output Box -->
+    <div id="outputBox" class="output-box">
+      <p class="placeholder">AI response will appear here...</p>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+      <button id="settingsBtn" title="Settings ⚙️">⚙️</button>
+      <span>v1.0</span>
+    </div>
+  </div>
+    <script src="marked.min.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

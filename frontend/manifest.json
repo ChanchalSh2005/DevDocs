@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "DevDocs+",
+  "version": "1.0",
+  "description": "AI-powered Developer Doc Assistant",
+  "permissions": ["activeTab", "scripting"],
+  "background": { "service_worker": "background.js" },
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ],
+ "web_accessible_resources": [
+  {
+    "resources": ["popup.html"],
+    "matches": ["<all_urls>"]
+  }
+]
+}
